@@ -31,7 +31,7 @@ export default function ProductPage() {
   }
 
   return (
-    <div className="min-h-screen bg-zinc-950 relative overflow-hidden">
+    <div className="min-h-screen² bg-zinc-950 relative overflow-hidden">
       {/* Artistic Background */}
       <div className="fixed inset-0 opacity-20">
         <div className="absolute top-40 right-20 w-96 h-96 bg-zinc-800 rounded-full blur-3xl"></div>

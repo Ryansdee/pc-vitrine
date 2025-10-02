@@ -21,15 +21,30 @@ export default function AdminPage() {
     images: []
   });
 
-  const ADMIN_PASSWORD = "S2021@Ryan";
 
-  const handleLogin = () => {
-    if (password === ADMIN_PASSWORD) {
-      setAuthenticated(true);
-    } else {
-      alert("Mot de passe incorrect");
+
+const handleLogin = async () => {
+  try {
+    const res = await fetch("/api/admin-login", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ password }),
+    });
+
+    if (!res.ok) {
+      return alert("Erreur serveur, veuillez réessayer");
     }
-  };
+
+    const data = await res.json(); // <-- ça fonctionne si l'API renvoie bien du JSON
+
+    if (data.success) setAuthenticated(true);
+    else alert("Mot de passe incorrect");
+  } catch (err) {
+    console.error(err);
+    alert("Erreur lors de la connexion");
+  }
+};
+    
 
 const handleAdd = async () => {
   if (!newPC.id || !newPC.title) return alert("ID et titre obligatoires");
