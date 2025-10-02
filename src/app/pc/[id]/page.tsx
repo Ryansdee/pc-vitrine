@@ -15,7 +15,7 @@ export default function ProductPage() {
         <div className="text-center">
           <div className="w-px h-32 bg-zinc-800 mx-auto mb-8"></div>
           <h2 className="text-3xl font-light text-zinc-400 mb-4">Configuration introuvable</h2>
-          <p className="text-zinc-600 font-light mb-8">Cette r&eacute;f&eacute;rence n'existe pas dans notre collection</p>
+          <p className="text-zinc-600 font-light mb-8">Cette r&eacute;f&eacute;rence n&apos;existe pas dans notre collection</p>
           <Link 
             href="/"
             className="inline-flex items-center gap-2 px-6 py-3 bg-white text-zinc-950 text-sm uppercase tracking-wide font-light hover:bg-zinc-100 transition-colors"
@@ -228,7 +228,7 @@ export default function ProductPage() {
             <div className="max-w-2xl">
               <h2 className="text-3xl font-light text-white mb-6">Int&eacute;ress&eacute; par cette configuration ?</h2>
               <p className="text-zinc-400 font-light leading-relaxed mb-8">
-                Contactez-nous pour obtenir plus d'informations, planifier une d&eacute;monstration ou discuter de vos besoins sp&eacute;cifiques.
+                Contactez-nous pour obtenir plus d&apos;informations, planifier une d&eacute;monstration ou discuter de vos besoins sp&eacute;cifiques.
               </p>
                 <button
                 onClick={() => {
