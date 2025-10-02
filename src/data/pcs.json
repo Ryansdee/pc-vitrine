@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1",
+    "title": "PC Gamer Ryzen 5 5600 + RX 580",
+    "price": 320,
+    "description": "🚀 Prêt à jouer dès maintenant ! Idéal pour les jeux compétitifs du moment comme Fortnite, Valorant, CS:GO, League of Legends, Apex Legends…",
+    "configuration": [
+      "CPU : AMD Ryzen 5 5600 (6 cœurs / 12 threads)",
+      "GPU : RX 580 8 Go → Full HD fluide sur la plupart des jeux",
+      "RAM : 16 Go DDR4 3600 MHz Corsair Vengeance",
+      "Carte mère : mATX AM4",
+      "Stockage : SSD 500 Go SATA",
+      "Ventirad RGB + boîtier mATX + alimentation 500 W (neuf)"
+    ],
+    "performance": [
+      "Jeux compétitifs en 1080p → 200+ FPS selon le titre",
+      "Jeux AAA Full HD → 60/120 FPS sur réglages moyens et 60 FPS en élevé",
+      "Expérience fluide et agréable sans compromis"
+    ],
+    "advantages": [
+      "Mélange pièces neuves et d’occasion → prix attractif",
+      "Testé et fonctionnel → prêt à jouer",
+      "Montage soigné + vidéo disponible pour montrer le fonctionnement"
+    ],
+    "video": "/videos/pc-test.mp4",
+    "images": [
+      "/images/pc1.png"
+    ]
+  }
+]

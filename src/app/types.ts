@@ -4,6 +4,9 @@ export interface PC {
   title: string;
   price: number;
   description: string;
+  configuration: string[];
+  performance: string[];
+  advantages: string[];
   video: string;
   images: string[];
 }
