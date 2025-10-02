@@ -15,7 +15,7 @@ export default function ProductPage() {
         <div className="text-center">
           <div className="w-px h-32 bg-zinc-800 mx-auto mb-8"></div>
           <h2 className="text-3xl font-light text-zinc-400 mb-4">Configuration introuvable</h2>
-          <p className="text-zinc-600 font-light mb-8">Cette référence n'existe pas dans notre collection</p>
+          <p className="text-zinc-600 font-light mb-8">Cette r&eacute;f&eacute;rence n'existe pas dans notre collection</p>
           <Link 
             href="/"
             className="inline-flex items-center gap-2 px-6 py-3 bg-white text-zinc-950 text-sm uppercase tracking-wide font-light hover:bg-zinc-100 transition-colors"
@@ -66,7 +66,7 @@ export default function ProductPage() {
           <header className="mb-16">
             <div className="flex items-center gap-4 mb-6">
               <div className="w-12 h-0.5 bg-zinc-700"></div>
-              <span className="text-zinc-600 text-xs tracking-widest uppercase font-light">Spécifications détaillées</span>
+              <span className="text-zinc-600 text-xs tracking-widest uppercase font-light">Sp&eacute;cifications d&eacute;taill&eacute;es</span>
             </div>
             
             <h1 className="text-6xl font-light text-white tracking-tight mb-8 leading-tight max-w-4xl">
@@ -164,7 +164,7 @@ export default function ProductPage() {
               {pc.video && (
                 <section>
                   <div className="flex items-center gap-4 mb-6">
-                    <span className="text-zinc-600 text-xs tracking-widest uppercase font-light">Présentation vidéo</span>
+                    <span className="text-zinc-600 text-xs tracking-widest uppercase font-light">Pr&eacute;sentation vid&eacute;o</span>
                     <div className="flex-1 h-px bg-zinc-800"></div>
                   </div>
                   
@@ -176,7 +176,7 @@ export default function ProductPage() {
                         className="w-full aspect-video bg-black"
                       >
                         <source src={pc.video} type="video/mp4" />
-                        Votre navigateur ne supporte pas la lecture vidéo.
+                        Votre navigateur ne supporte pas la lecture vid&eacute;o.
                       </video>
                     </div>
                   </div>
@@ -226,16 +226,16 @@ export default function ProductPage() {
           {/* Contact Section */}
           <section className="border-t border-zinc-800 pt-16">
             <div className="max-w-2xl">
-              <h2 className="text-3xl font-light text-white mb-6">Intéressé par cette configuration ?</h2>
+              <h2 className="text-3xl font-light text-white mb-6">Int&eacute;ress&eacute; par cette configuration ?</h2>
               <p className="text-zinc-400 font-light leading-relaxed mb-8">
-                Contactez-nous pour obtenir plus d'informations, planifier une démonstration ou discuter de vos besoins spécifiques.
+                Contactez-nous pour obtenir plus d'informations, planifier une d&eacute;monstration ou discuter de vos besoins sp&eacute;cifiques.
               </p>
                 <button
                 onClick={() => {
                     const subject = encodeURIComponent(`Demande d'information : ${pc.title}`);
                     const body = encodeURIComponent(
                     `Bonjour Premium Systems,%0D%0A%0D%0A` +
-                    `Je suis intéressé par la configuration suivante :%0D%0A` +
+                    `Je suis int&eacute;ress&eacute; par la configuration suivante :%0D%0A` +
                     `Titre : ${pc.title}%0D%0A` +
                     `ID : ${pc.id}%0D%0A` +
                     `Prix : ${pc.price} €%0D%0A%0D%0A` +
